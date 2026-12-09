@@ -19,11 +19,11 @@ I enjoy working with data, exploring patterns, building interactive dashboards, 
 
 1. Sales Performance Analysis Dashboard
 
-Tools: Power BI | SQL | Python
+ Tools: Power BI | SQL | Python
 
--Developed an interactive sales dashboard to analyze business performance.
--Visualized key metrics, sales trends, product performance, and regional insights.
--Created interactive reports to support data-driven business decisions.
+**Developed an interactive sales dashboard to analyze business performance.**
+**-Visualized key metrics, sales trends, product performance, and regional insights.**
+**-Created interactive reports to support data-driven business decisions.**
 
 Project Repository: Sales-Performance-PowerBI-Dashboard
 
