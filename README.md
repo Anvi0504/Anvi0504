@@ -25,7 +25,7 @@ Tools: Power BI | SQL | Python
 -Visualized key metrics, sales trends, product performance, and regional insights.
 -Created interactive reports to support data-driven business decisions.
 
-Project Repository: Sales-Performance-PowerBI
+Project Repository: Sales-Performance-PowerBI-Dashboard
 
 ## 🎓 Education
 
