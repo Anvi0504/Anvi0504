@@ -17,7 +17,7 @@ I enjoy working with data, exploring patterns, building interactive dashboards, 
 
 ## 📊 Featured Projects
 
-1. Sales Performance Analysis Dashboard
+**1. Sales Performance Analysis Dashboard**
 
  Tools: Power BI | SQL | Python
 
