@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Anvi 👋
 
-<!--
-**Anvi0504/Anvi0504** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Power BI | Tableau | Machine Learning
 
-Here are some ideas to get you started:
+I'm a Computer Science undergraduate passionate about transforming raw data into meaningful insights and solving business problems through data analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with data, exploring patterns, building interactive dashboards, and applying analytical techniques to support data-driven decisions.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, SQL, C++, Java
+- **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis, Data Cleaning
+- **Data Visualization:** Power BI, Tableau, Matplotlib, Plotly
+- **Databases:** MySQL
+- **Machine Learning:** Scikit-learn, Predictive Analytics
+- **Tools:** Excel, Jupyter Notebook, Git, GitHub
+
+## 📊 Featured Projects
+
+1. Sales Performance Analysis Dashboard
+
+Tools: Power BI | SQL | Python
+
+-Developed an interactive sales dashboard to analyze business performance.
+-Visualized key metrics, sales trends, product performance, and regional insights.
+-Created interactive reports to support data-driven business decisions.
+
+Project Repository: Sales-Performance-PowerBI
+
+## 🎓 Education
+
+B.Tech – Computer Science and Engineering
+
+## 📫 Connect With Me
+
+- **GitHub:** [Anvi0504](https://github.com/Anvi0504)
+- **LinkedIn:** www.linkedin.com/in/anvi-soni-731655370
