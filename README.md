@@ -8,7 +8,7 @@ I enjoy working with data, exploring patterns, building interactive dashboards, 
 
 ## 🛠️ Technical Skills
 
-- **Programming:** Python, SQL, C++, Java
+- **Programming:** Python, SQL, C++
 - **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis, Data Cleaning
 - **Data Visualization:** Power BI, Tableau, Matplotlib, Plotly
 - **Databases:** MySQL
