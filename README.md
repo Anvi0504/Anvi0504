@@ -37,6 +37,17 @@ Tools: Python | SQL | Streamlit | Pandas | Data Visualization
 
 Project Repository: [Viral-Vortex-Reddit-Analysis](https://github.com/Anvi0504/Viral-Vortex-Reddit-Analysis)
 
+**2. Market Basket Analysis – Retail Product Affinity & Recommendation Analysis**
+
+Tools: Python | Pandas | MLxtend | FP-Growth | Association Rule Mining | Power BI
+
+- Analysed 10,000 grocery orders using FP-Growth to identify frequently purchased product combinations.
+- Generated 356 frequent itemsets and 113 association rules, identifying 79 strong product associations.
+- Discovered a high-affinity relationship between Organic Garlic and Organic Yellow Onion with a lift of **6.37×**.
+- Developed a 4-page interactive Power BI dashboard covering product affinity, category performance, purchasing patterns, and business recommendations.
+
+Project Repository: [Market-Basket-Analysis](https://github.com/Anvi0504/Market-Basket-Analysis)
+
 ## 🎓 Education
 
 B.Tech – Computer Science and Engineering
