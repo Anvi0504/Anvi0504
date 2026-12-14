@@ -25,7 +25,17 @@ I enjoy working with data, exploring patterns, building interactive dashboards, 
 - Visualized key metrics, sales trends, product performance, and regional insights.
 - Created interactive reports to support data-driven business decisions.
 
-Project Repository: Sales-Performance-PowerBI-Dashboard
+Project Repository: [Sales-Performance-PowerBI-Dashboard](https://github.com/Anvi0504/Sales-Performance-PowerBI-Dashboard.git)
+
+**2. Viral Vortex – Reddit Data Analysis**
+
+Tools: Python | SQL | Streamlit | Pandas | Data Visualization
+
+- Developed an end-to-end Reddit analytics project to analyze post engagement, trending topics, subreddit performance, and posting patterns.
+- Performed data collection, cleaning, feature engineering, and exploratory data analysis to uncover engagement trends and content insights.
+- Built an interactive Streamlit dashboard to visualize KPIs, high-performing posts, trending keywords, and optimal posting times.
+
+Project Repository: [Viral-Vortex-Reddit-Analysis](https://github.com/Anvi0504/Viral-Vortex-Reddit-Analysis)
 
 ## 🎓 Education
 
